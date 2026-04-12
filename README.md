@@ -43,6 +43,8 @@
 
 ## 🚀 Top Projects
 - 🔐 Cyber Security Awareness Chatbot
+- Rental Management System
+- E- Library System
 - Lost Link  
 - 🌐 Web Development Projects
   
