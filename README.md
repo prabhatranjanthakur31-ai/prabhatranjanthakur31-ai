@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Prabhat Ranjan Thakur</h1>
-<h3 align="center">🚀 B.Tech Student | 💻 Freelancer  | ✍️ Content Writer</h3>
+<h3 align="center">🚀 B.Tech Student | 💻 Freelancer  | ✍️ Excel</h3>
 
 ---
 
@@ -9,6 +9,7 @@
 - 🤖 Interested in **Machine Learning & Cyber Security**  
 - 🧠 Love solving real-world problems with code  
 - 🚀 Currently working on: **Cyber Security Awareness Chatbot & Lost Link**
+- Cortex Library
   
 ---
 
@@ -46,7 +47,8 @@
 - 🔐 Cyber Security Awareness Chatbot
 - Rental Management System
 - E- Library System
-- Lost Link  
+- Lost Link
+- Cortex Library
 - 🌐 Web Development Projects
   
 ---
